@@ -1,0 +1,172 @@
+/* Custom Fonts (assuming a simple sans-serif like Arial/Helvetica) */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #333; /* Default text color */
+}
+
+/* Container and Background */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* This creates the dark purple background with the image overlay */
+    background: linear-gradient(rgba(90, 35, 154, 0.8), rgba(90, 35, 154, 0.8)), 
+                url('background-image-placeholder.jpg') no-repeat center center/cover;
+}
+
+/* Header Section (The top purple part) */
+.header {
+    flex-grow: 1; /* Allows the header to take up more space */
+    padding: 40px 20px 0;
+    color: #fff;
+    text-align: left;
+    position: relative;
+    z-index: 2; /* Ensure header content is above the curve */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+.logo img {
+    width: 25px; /* Adjust size for the logo icon */
+    filter: brightness(0) invert(1); /* Makes a simple logo image white */
+}
+
+.main-title {
+    font-size: 4.5em; /* Large, bold title */
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: -2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Main Content Area (Starting with the curved white background) */
+.content {
+    background-color: #fff;
+    padding: 80px 20px 40px;
+    border-top-left-radius: 60px; /* Creates the big top-left curve */
+    border-top-right-radius: 60px; /* Creates the big top-right curve */
+    transform: translateY(20px); /* Slightly lift the curve over the background */
+    z-index: 1;
+    position: relative;
+    text-align: center; /* Center main content elements */
+}
+
+/* Order Button */
+.order-section {
+    margin-bottom: 30px;
+}
+
+.order-button {
+    display: inline-block;
+    padding: 15px 50px;
+    background-color: #ffc93c; /* Bright yellow/orange color */
+    color: #333;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+    border-radius: 40px; /* Very rounded pill shape */
+    border: 3px solid #f9e29e; /* Light yellow border for emphasis */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
+}
+
+.order-button:hover {
+    background-color: #ffb800;
+}
+
+.description {
+    margin-top: 20px;
+    font-size: 1.1em;
+    color: #555;
+}
+
+/* Delivery Information Box */
+.info-box {
+    background-color: #e8e8e8; /* Light gray background */
+    padding: 30px 20px;
+    margin: 40px auto;
+    border-radius: 15px;
+    max-width: 350px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.info-box p {
+    font-size: 1.5em;
+    line-height: 1.4;
+    font-weight: 500;
+    margin: 0;
+}
+
+.info-box strong {
+    font-weight: bold;
+    color: #5a239a; /* Highlight Free Delivery in purple */
+}
+
+/* Contact Information */
+.contact-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 10px;
+}
+
+.phone-icon {
+    width: 35px; /* Size of the phone icon */
+    height: 35px;
+    /* Assuming a purple circle with a white phone icon inside */
+    background-color: #5a239a;
+    border-radius: 50%;
+    /* Replace with an actual phone icon image or use a library */
+    /* Placeholder styles for the icon */
+    content: ''; 
+    padding: 5px; 
+    box-sizing: border-box;
+}
+.phone-icon:before {
+    content: '📞'; /* Use a simple emoji placeholder */
+    display: block;
+    font-size: 20px;
+    color: white;
+    line-height: 25px;
+}
+/* Adjusting the placeholder to match the design */
+.contact-info .phone-icon {
+    width: 45px;
+    height: 45px;
+    background-color: #5a239a; 
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Making the placeholder appear like the icon in the image */
+.contact-info .phone-icon:before {
+    content: '📱'; 
+    color: white;
+    font-size: 20px; 
+}
+
+
+.contact-info p {
+    text-align: left;
+    line-height: 1.3;
+    font-size: 1.1em;
+}
+
+.contact-info strong {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #5a239a;
+}
